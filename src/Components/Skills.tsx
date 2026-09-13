@@ -2,7 +2,8 @@ import React from "react";
 
 function Skills() {
         return(
-            <div className="box">  
+        <>
+            <div className="box" id="skills">  
                     <h1 className="skills-title">Skills</h1>
                     <br/>
                     <div className="box-skills">
@@ -27,7 +28,7 @@ function Skills() {
                         <div className="imgbox">
                                 <img src="/images/react.svg" className="skill-logo"/>
                                 <div className="infoimg">
-                                        <div className="textimg">React</div>
+                                        <div className="textimg">React JS</div>
                                 </div>
                         </div>
                         <div className="imgbox">
@@ -89,6 +90,7 @@ function Skills() {
                         </div>
                     </div>
             </div>
+        </>
         )
 }
 export default Skills;
