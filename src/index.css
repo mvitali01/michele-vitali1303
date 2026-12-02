@@ -88,7 +88,8 @@ div.links{
   display: flex;
   flex-direction: row;
   justify-content: right;
-  width: 70%;
+  padding: 20px;
+  width: 80%;
 }
 img.icon{
   margin: 5px;
@@ -147,31 +148,62 @@ h1 {
   font-size: 3.2em;
   line-height: 1.1;
 }
+input[type=text]{
+  position: absolute;
+  width: 80%;
+  height: 30px;
+  background-color: deepskyblue;
+  color: white;
+  border: 2px solid white;
+  border-radius: 3px;
+  font-size: large;
+  font-weight: bold;
+}
+input[type=email]{
+  position: absolute;
+  width: 80%;
+  height: 30px;
+  background-color: deepskyblue;
+  color: white;
+  border: 2px solid white;
+  border-radius: 3px;
+  font-size: large;
+  font-weight: bold;
+}
+textarea{
+  width: 98%;
+  height: 150px;
+  background-color: deepskyblue;
+  color: white;
+  border: 2px solid white;
+  border-radius: 3px;
+  font-size: large;
+  font-weight: bold;
+}
 button{
-  padding: 0.6em 2em;
-  background-color: #0b0d10;
-  border: none;
+  padding: 5px;
+  margin: 5px;
+  background-color: black;
+  width: 200px;
+  height: 50px;
+  border: 2px solid white;
   color: #f0f0f0;
   align-items: center;
-  justify-content: center;
   position: relative;
-  border-radius: 1000px;
-  display: flex;
+  align-self: center;
+  border-radius: 5px;
 }
 button::after {
-  content: '';
-  position: absolute;
-  top: -2px;
-  left: -2px;
-  right: -2px;
-  bottom: -2px;
-  background: linear-gradient(to right, rgb(0, 255, 195), rgb(28, 194, 231));
-  border-radius: 1000px;
+  background-color: white;
+  color: black;
+  border-radius: 5px;
   z-index: -1;
 }
 
 button:hover {
-  box-shadow: 0 0 25px gold;
+  box-shadow: 0 0 25px whitesmoke;
+  background-color: white;
+  color: black;
   transform: scale(1.05);
 }
 
@@ -197,6 +229,44 @@ button:hover {
   align-items: center;
   justify-content: center;
 }
+.box-email{
+  background-color: blue;
+  width: 60%;
+  border-radius: 4px;
+  display: inline-block;
+  margin-bottom: 5px;
+  padding: 5px;
+}
+.box-social{
+  background-color: blue;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: 20%;
+  border-radius: 5px;
+  margin: 10px;
+}
+.label-email{
+  text-align: left;
+  position: relative;
+  display: flex;
+  margin: 5px;
+  padding: 5px;
+
+}
+.label-message{
+  text-align: left;
+  position: relative;
+  margin: 5px;
+  padding: 5px;
+}
+.label-social{
+  text-align: left;
+  position: relative;
+  margin: 5px;
+  padding: 5px;
+}
 strong.i{
   color: aqua
 }
@@ -212,9 +282,23 @@ strong.i{
   height: 50px;
   margin: 13px;
 }
+.imgsocialbox{
+  
+  margin:10px;
+  width: 50px;
+  height: 50px;
+}
 .skill-logo {
   opacity: 1;
   display: block;
+  width: 50px;
+  height: 50px;
+  transition: .5s ease;
+  backface-visibility: hidden;
+  overflow: hidden;
+}
+.social-logo {
+  opacity: 1;
   width: 50px;
   height: 50px;
   transition: .5s ease;
@@ -251,6 +335,9 @@ strong.i{
 }
 
 .imgbox:hover .skill-logo {
+  transform: scale(1.2);
+}
+.imgsocialbox:hover .social-logo {
   transform: scale(1.2);
 }
 
